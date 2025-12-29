@@ -1,0 +1,100 @@
+/* Global styles */
+body {
+  font-family: Arial, sans-serif;
+  background-image: url("/images/sunflower.jpg");
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+}
+
+header{
+  color: #0d4b6f;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+#admin-button{
+  margin-left: 80vw;
+  margin-bottom: 2vh;
+  background-color: #0d4b6f;
+  color: white;
+  font-size: 16px;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+}
+
+#admin-button:hover{
+  background-color: #FF3CAC;
+  background-image: linear-gradient(225deg, #FF3CAC 0%, #784BA0 50%, #2B86C5 100%); 
+  cursor: pointer;
+}
+
+#form-heading{
+  background-color:#0d4b6f;
+  color:white;
+  letter-spacing: 2px;
+  font-size:x-large;
+  font-weight: bold;
+  border-radius: 10px 10px 0 0;
+}
+
+#form-div{
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 2.5px 5.0px 5.0px hsl(0deg 0% 0% / 0.42);
+  width: 80vw;
+  margin: auto;
+  border-radius: 20px;
+  height: 50vh;
+  padding-top: 2vh;
+  padding-bottom: 2vh;
+}
+
+
+.feedback-form {
+  background-color:aliceblue;
+  /* background-color: rgb(254, 254, 206); */
+  box-shadow: 2.5px 5.0px 5.0px hsl(0deg 0% 0% / 0.42);
+  width: 70vw;
+  height: 45vh;
+  margin: auto;
+  border-radius: 10px;
+  text-align: center;
+}
+
+
+.feedback-form input, 
+.feedback-form textarea, 
+.feedback-form select {
+  text-align: center;
+  letter-spacing: 2px;
+  width: 80%;
+  padding: 10px;
+  margin-top: 2vh;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.feedback-form button {
+  
+  background-color:#0d4b6f;
+  color: white;
+  padding: 10px 20px;
+  margin-top: 2vh;
+  margin-bottom: 2vh;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.feedback-form button:hover {
+  background-color: #FF3CAC;
+  background-image: linear-gradient(225deg, #FF3CAC 0%, #784BA0 50%, #2B86C5 100%);
+  cursor: pointer;
+}

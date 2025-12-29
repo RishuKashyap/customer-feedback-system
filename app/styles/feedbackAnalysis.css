@@ -1,0 +1,39 @@
+#analysis-div{
+    color: #0d4b6f;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 2.5px 5.0px 5.0px hsl(0deg 0% 0% / 0.42);
+    width: 80vw;
+    margin: auto;
+    border-radius: 20px;
+    height: 135vh;
+    padding-top: 9vh;
+    padding-bottom: 2vh;
+  }
+
+  #feedback-heading{
+    color: #0d4b6f;
+  }
+  #logout-button{
+    margin-left: 80vw;
+    margin-bottom: 2vh;
+    background-color: #0d4b6f;
+    color: white;
+    font-size: 16px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+  }
+
+  #display-div{
+    padding: 4vh;
+    background-color:aliceblue;
+    color: #0d4b6f;
+    box-shadow: 2.5px 5.0px 5.0px hsl(0deg 0% 0% / 0.42);
+    width: 70vw;
+    height: 120vh;
+    margin: auto;
+    border-radius: 10px;
+    text-align: center;
+  }
